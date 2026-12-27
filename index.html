@@ -370,6 +370,7 @@
     .goods ul { list-style:none; margin-bottom:1.6rem; line-height:1.6; }
     .goods li { padding:.35rem 0 .35rem 1.5rem; position:relative; }
     .goods li::before { content:''; position:absolute; left:0; top:.85rem; width:9px; height:9px; border-radius:50%; background:#ffb038; box-shadow:0 0 0 3px #20130b; }
+    .goods-price { font-family:'Rubik',sans-serif; font-weight:700; font-size:1.9rem; line-height:1.2; margin-bottom:1rem; } .goods-price small { font-family:'Mulish',sans-serif; font-weight:400; font-size:.95rem; color:var(--muted); margin-left:.4rem; }
     .goods .note { font-size:.85rem; color:var(--muted); }
     .ptable { border-collapse:collapse; width:100%; max-width:30rem; margin-bottom:.8rem; font-variant-numeric:tabular-nums; }
     .ptable th,.ptable td { text-align:left; padding:.5rem .4rem; border-bottom:1px solid rgba(32,19,11,.14); }
@@ -940,7 +941,8 @@ function lpOrder() {
         <li>Рамка с подсветкой, светлая или тёмная</li>
         <li>Доставка по Казахстану бесплатно</li>
       </ul>
-      <p>Пришлите фото в WhatsApp, мы посмотрим, подходит ли оно, и назовём цену.</p>
+      <div class="goods-price">5 990 ₸ <small>доставка бесплатно</small></div>
+      <p>Пришлите фото в WhatsApp, мы посмотрим, подходит ли оно.</p>
       <button class="btn-dark" onclick="quickOrder('Литофан из фото')">Заказать литофан</button>
     </div>
   </div>
