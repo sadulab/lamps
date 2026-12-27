@@ -3,24 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>sadu lab — 3D Светильники</title>
+  <title>sadu lab: 3D-печать в Кызылорде. Лампы, литофаны, топперы</title>
+  <meta name="description" content="Печатаем на 3D-принтере лампы, литофаны из ваших фото и топперы для кофеен. Кызылорда, бесплатная доставка по Казахстану." />
+  <meta property="og:title" content="sadu lab: 3D-печать в Кызылорде" />
+  <meta property="og:description" content="Лампы, литофаны из ваших фото и топперы для кофеен. Бесплатная доставка по Казахстану." />
+  <meta property="og:image" content="https://sadulab.github.io/lamps/img/logo.png" />
+  <link rel="icon" type="image/png" href="img/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700;800&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8f2e8;
+      --bg: #fff8ec;
       --surface: #ede4d5;
       --card: #fdf8f0;
       --accent: #9c5a1d;
       --accent2: #c47c35;
       --accent3: #6b3a10;
-      --text: #2a1a0a;
-      --muted: #9a7a5a;
+      --text: #20130b;
+      --muted: #7d5f42;
       --glow: rgba(156, 90, 29, 0.28);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body { background: var(--bg); color: var(--text); font-family: 'Mulish', sans-serif; font-weight: 300; overflow-x: hidden; }
+    body { background: var(--bg); color: var(--text); font-family: 'Mulish', sans-serif; font-weight: 400; overflow-x: hidden; }
     body::before {
       content: ''; position: fixed; inset: 0;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
@@ -40,7 +45,7 @@
       background: rgba(240,232,220,0.88); backdrop-filter: blur(14px);
       border-bottom: 1px solid rgba(0,0,0,0.07);
     }
-    .logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.9rem; letter-spacing: 0.06em; color: var(--text); text-decoration: none; }
+    .logo { font-family: 'Rubik', sans-serif; font-size: 1.9rem; letter-spacing: 0.06em; color: var(--text); text-decoration: none; }
     .logo span { color: var(--accent); }
     .nav-links { display: flex; gap: 2.5rem; list-style: none; }
     .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; transition: color 0.25s; }
@@ -113,7 +118,7 @@
     }
     @keyframes dotBlink { 0%,100%{opacity:0.25;} 50%{opacity:1;} }
     .promo-title {
-      font-family: 'Bebas Neue', sans-serif;
+      font-family: 'Rubik', sans-serif;
       font-size: clamp(1.4rem, 3vw, 2rem);
       letter-spacing: 0.04em;
       color: #fff;
@@ -174,7 +179,7 @@
     #catalog::after { content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse 50% 80% at 15% 30%, rgba(255,190,90,0.055) 0%, transparent 60%); pointer-events: none; z-index: 0; }
     #catalog > * { position: relative; z-index: 1; }
     .section-tag { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.5rem; }
-    .section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1; margin-bottom: 3rem; }
+    .section-title { font-family: 'Rubik', sans-serif; font-size: clamp(1.8rem, 3.6vw, 2.7rem); font-weight: 700; line-height: 1.1; margin-bottom: 1.6rem; }
     .catalog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; max-width: 1100px; }
     .product-card { background: var(--card); border: 1px solid rgba(156,90,29,0.12); border-radius: 8px; overflow: hidden; transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; cursor: pointer; display: flex; flex-direction: column; }
     .product-card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px rgba(0,0,0,0.10), 0 0 30px rgba(255,190,80,0.15); border-color: rgba(200,150,60,0.3); }
@@ -186,7 +191,7 @@
     .product-name { font-weight: 700; font-size: 1rem; margin-bottom: 0.6rem; }
     .product-desc { display: none; }
     .product-footer { display: flex; flex-direction: column; gap: 0.7rem; margin-top: auto; }
-    .product-price { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; color: var(--accent); }
+    .product-price { font-family: 'Rubik', sans-serif; font-size: 1.6rem; color: var(--accent); }
     .product-price small { font-family: 'Mulish', sans-serif; font-size: 0.72rem; color: var(--muted); display: block; margin-top: -4px; }
     .btn-add { background: var(--accent); color: #fff; border: none; padding: 0.65rem 1rem; border-radius: 4px; font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; font-weight: 700; transition: all 0.25s; display: flex; align-items: center; justify-content: center; gap: 0.4rem; width: 100%; }
     .btn-add:hover { background: var(--accent3); box-shadow: 0 4px 16px rgba(156,90,29,0.35); }
@@ -210,7 +215,7 @@
     .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 3rem; position: relative; }
     .process-steps::before { content: ''; position: absolute; top: 28px; left: 12%; right: 12%; height: 1px; background: linear-gradient(to right, var(--accent), var(--accent2), var(--accent)); opacity: 0.3; }
     .step { text-align: center; padding: 0 1.5rem; }
-    .step-num { width: 56px; height: 56px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; color: var(--accent); margin: 0 auto 1.2rem; position: relative; z-index: 1; box-shadow: 0 0 24px rgba(156,90,29,0.25); }
+    .step-num { width: 56px; height: 56px; border-radius: 50%; background: var(--card); border: 2px solid var(--accent); display: flex; align-items: center; justify-content: center; font-family: 'Rubik', sans-serif; font-size: 1.5rem; color: var(--accent); margin: 0 auto 1.2rem; position: relative; z-index: 1; box-shadow: 0 0 24px rgba(156,90,29,0.25); }
     .step-title { font-weight: 700; margin-bottom: 0.5rem; }
     .step-desc { color: var(--muted); font-size: 0.85rem; line-height: 1.6; }
 
@@ -233,7 +238,7 @@
 
     /* FOOTER */
     footer { border-top: 1px solid rgba(156,90,29,0.15); padding: 2.5rem 4rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
-    .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; }
+    .footer-logo { font-family: 'Rubik', sans-serif; font-size: 1.5rem; }
     .footer-logo span { color: var(--accent); }
     .footer-copy { color: var(--muted); font-size: 0.82rem; }
     .social-links { display: flex; gap: 1rem; }
@@ -264,9 +269,9 @@
     .slider-counter { position: absolute; bottom: 12px; right: 14px; background: rgba(0,0,0,0.55); color: #fff; font-size: 0.78rem; padding: 0.2rem 0.7rem; border-radius: 20px; z-index: 6; }
 
     .modal-body { padding: 1.8rem 2rem 2rem; }
-    .modal-title { font-family: 'Bebas Neue', sans-serif; font-size: 2.2rem; margin-bottom: 0.3rem; }
+    .modal-title { font-family: 'Rubik', sans-serif; font-size: 2.2rem; margin-bottom: 0.3rem; }
     .modal-subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.2rem; line-height: 1.6; }
-    .modal-price { font-family: 'Bebas Neue', sans-serif; font-size: 2.4rem; color: var(--accent); margin-bottom: 1.2rem; }
+    .modal-price { font-family: 'Rubik', sans-serif; font-size: 2.4rem; color: var(--accent); margin-bottom: 1.2rem; }
     .modal-features { list-style: none; color: var(--muted); font-size: 0.88rem; line-height: 2.1; margin-bottom: 1.5rem; }
     .modal-features li::before { content: '✓  '; color: var(--accent); font-weight: 700; }
     .modal-order-btn { width: 100%; background: var(--accent); color: #f5f4f1; border: none; padding: 1rem; border-radius: 2px; font-family: 'Mulish', sans-serif; font-size: 0.95rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; cursor: pointer; transition: box-shadow 0.3s, transform 0.2s; }
@@ -296,7 +301,7 @@
       font-weight: 400; line-height: 1;
     }
     .price-new {
-      font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem;
+      font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 1.35rem;
       color: #dc2626; line-height: 1;
     }
     .price-new small {
@@ -313,7 +318,7 @@
     /* MODAL PRICE with sale */
     .modal-price-wrap { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1.2rem; flex-wrap: wrap; }
     .modal-price-old { font-size: 1.1rem; color: var(--muted); text-decoration: line-through; font-weight: 400; }
-    .modal-price-new { font-family: 'Bebas Neue', sans-serif; font-size: 2.4rem; color: #dc2626; }
+    .modal-price-new { font-family: 'Rubik', sans-serif; font-size: 2.4rem; color: #dc2626; }
 
     /* SALE badge on card */
     .badge-sale { background: #dc2626; color: #fff; }
@@ -326,7 +331,7 @@
 
       #catalog, #why, #process, #contact { padding: 4rem 1.5rem; }
       .catalog-grid { grid-template-columns: repeat(2, 1fr); max-width: 100%; width: 100%; gap: 0.9rem; }
-      .section-title { font-size: clamp(2rem, 10vw, 3rem); word-break: break-word; }
+      .section-title { font-size: clamp(1.6rem, 7.4vw, 2.2rem); }
 
       .features-grid { grid-template-columns: 1fr; }
 
@@ -342,17 +347,56 @@
 
       .notification { right: 1rem; left: 1rem; max-width: none; }
     }
+
+    .logo { display:flex; line-height:0; }
+    .nav-links { gap: 1.8rem; }
+    .hero { margin: 6.2rem 4rem 3rem; background:#ffb038; border-radius:18px; padding:3rem; display:grid; grid-template-columns: 1.05fr 1fr; gap:2.5rem; align-items:center; }
+    .hero h1 { font-family:'Rubik',sans-serif; font-weight:700; font-size:clamp(1.8rem,3.5vw,2.9rem); line-height:1.12; }
+    .hero p { margin:1.1rem 0 1.6rem; font-size:1.02rem; line-height:1.6; max-width:30rem; }
+    .hero-btns { display:flex; gap:.8rem; flex-wrap:wrap; }
+    .btn-dark,.btn-line { display:inline-flex; align-items:center; min-height:48px; padding:0 1.4rem; border-radius:8px; font-weight:700; font-size:.95rem; text-decoration:none; cursor:pointer; font-family:'Mulish',sans-serif; border:2px solid #20130b; }
+    .btn-dark { background:#20130b; color:#fff3df; } .btn-dark:hover { background:#4a2412; }
+    .btn-line { background:transparent; color:#20130b; } .btn-line:hover { background:rgba(32,19,11,.08); }
+    .hero-cats { display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem; }
+    .hero-cats a { display:block; background:#fff3df; border-radius:12px; overflow:hidden; text-decoration:none; color:#20130b; font-weight:700; text-align:center; transition:transform .25s; }
+    .hero-cats a:hover { transform:translateY(-4px); }
+    .hero-cats img { width:100%; aspect-ratio:3/4; object-fit:cover; display:block; }
+    .hero-cats span { display:block; padding:.7rem .3rem; font-size:.95rem; }
+    .goods { padding:5rem 4rem; } .goods.alt { background:var(--surface); }
+    .goods-grid { display:grid; grid-template-columns:1.15fr 1fr; gap:3rem; align-items:center; }
+    .goods-photos { display:grid; grid-template-columns:repeat(2,1fr); gap:.8rem; }
+    .goods-photos img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:10px; display:block; }
+    .goods p { line-height:1.7; margin-bottom:1rem; max-width:34rem; }
+    .goods ul { list-style:none; margin-bottom:1.6rem; line-height:1.6; }
+    .goods li { padding:.35rem 0 .35rem 1.5rem; position:relative; }
+    .goods li::before { content:''; position:absolute; left:0; top:.85rem; width:9px; height:9px; border-radius:50%; background:#ffb038; box-shadow:0 0 0 3px #20130b; }
+    .goods .note { font-size:.85rem; color:var(--muted); }
+    .ptable { border-collapse:collapse; width:100%; max-width:30rem; margin-bottom:.8rem; font-variant-numeric:tabular-nums; }
+    .ptable th,.ptable td { text-align:left; padding:.5rem .4rem; border-bottom:1px solid rgba(32,19,11,.14); }
+    .ptable th { font-size:.85rem; color:var(--muted); font-weight:600; }
+    .ptable td:last-child { font-weight:700; }
+    #catalog,.goods { scroll-margin-top:70px; }
+    @media (max-width: 1100px) { .nav-links { gap:1.1rem; } .hero { grid-template-columns:1fr; } }
+    @media (max-width: 900px) {
+      .hero { margin:5.4rem 1rem 1.5rem; padding:1.6rem 1.2rem; gap:1.6rem; }
+      .hero-cats { gap:.5rem; } .hero-cats span { font-size:.85rem; }
+      .goods { padding:3.5rem 1.5rem; } .goods-grid { grid-template-columns:1fr; gap:1.8rem; }
+      #lightpreview,#quick-order { padding-left:1.5rem !important; padding-right:1.5rem !important; }
+    }
+    @media (max-width: 520px) { .product-info { padding:.8rem; } .btn-add { padding:.65rem .4rem; font-size:.75rem; } }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation:none !important; transition:none !important; } }
   </style>
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
-  <a class="logo" href="#" onclick="showPage('home');return false;">sadu<span> lab</span></a>
+  <a class="logo" href="#" onclick="showPage('home');return false;"><svg viewBox="100 318 822 316" height="38" role="img" aria-label="sadu lab"><g fill="none" stroke="#20130B" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"><circle cx="394" cy="520" r="74"/><circle cx="604" cy="520" r="74"/><path d="M250 462C228 440 150 432 142 478C136 520 254 512 250 562C246 608 160 606 134 578"/><path d="M468 446V594M678 352V594M756 446V528C756 616 888 616 888 528V446M888 528V594"/></g><circle cx="604" cy="520" r="60" fill="#FFF3DF"/><circle cx="604.0" cy="489.0" r="11" fill="#20130B"/><circle cx="633.5" cy="510.4" r="11" fill="#20130B"/><circle cx="622.2" cy="545.1" r="11" fill="#20130B"/><circle cx="585.8" cy="545.1" r="11" fill="#20130B"/><circle cx="574.5" cy="510.4" r="11" fill="#20130B"/><circle cx="604" cy="520" r="9" fill="#20130B"/></svg></a>
   <ul class="nav-links">
-    <li><a href="#" onclick="showPage('home');scrollToCatalog();return false;" id="nav-catalog">Каталог</a></li>
+    <li><a href="#catalog" onclick="showPage('home');scrollToSection('catalog');return false;" id="nav-catalog">Лампы</a></li>
+    <li><a href="#litofany" onclick="showPage('home');scrollToSection('litofany');return false;">Литофаны</a></li>
+    <li><a href="#toppery" onclick="showPage('home');scrollToSection('toppery');return false;">Топперы</a></li>
     <li><a href="#" onclick="showPage('about');return false;" id="nav-about">О нас</a></li>
-    <li><a href="#" onclick="showPage('about');scrollToSection('process');return false;" id="nav-process">Как работаем</a></li>
     <li><a href="#" onclick="showPage('about');scrollToSection('contact');return false;" id="nav-contact">Контакты</a></li>
   </ul>
   <a href="#" onclick="showPage('home');setTimeout(()=>{document.getElementById('quick-order').scrollIntoView({behavior:'smooth',block:'start'})},80);return false;" class="nav-cta">Заказать</a>
@@ -364,22 +408,20 @@
 <!-- ═══ HOME PAGE ═══ -->
 <div id="page-home" class="page-view">
 
-<!-- PROMO BAR -->
-<div class="promo-bar">
-  <div class="promo-inner">
-    <div class="promo-left">
-      <div class="promo-fire">🔥</div>
-      <div>
-        <div class="promo-label"><span class="pdot"></span>Ограниченное время</div>
-        <div class="promo-title">АКЦИЯ · УСПЕЙТЕ <em>ЗАКАЗАТЬ</em></div>
-        <div class="promo-sub">Скидки на все светильники — только сейчас</div>
-      </div>
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Печатаем на <span style="white-space:nowrap">3D-принтере</span> лампы, литофаны и топперы</h1>
+    <p>Мастерская в Кызылорде. Доставка по всему Казахстану бесплатная, на любой заказ.</p>
+    <div class="hero-btns">
+      <a class="btn-dark" href="#quick-order" onclick="showPage('home');scrollToSection('quick-order');return false;">Оставить заявку</a>
+      <a class="btn-line" href="https://instagram.com/sadu_lab" target="_blank" rel="noopener">Instagram</a>
     </div>
-    <div class="promo-pills">
-      <span class="promo-pill hot">🏷 Скидки до 50%</span>
-      <span class="promo-pill">🚚 Бесплатная доставка</span>
-      <span class="promo-pill">⚡ Осталось мало</span>
-    </div>
+  </div>
+  <div class="hero-cats">
+    <a href="#catalog" onclick="showPage('home');scrollToSection('catalog');return false;"><img src="img/img11.webp" alt="Лампа Aura"><span>Лампы</span></a>
+    <a href="#litofany" onclick="showPage('home');scrollToSection('litofany');return false;"><img src="img/lit3.webp" alt="Литофан со свадебным фото в рамке с подсветкой"><span>Литофаны</span></a>
+    <a href="#toppery" onclick="showPage('home');scrollToSection('toppery');return false;"><img src="img/top4.webp" alt="Топпер-капибара на крышке стакана"><span>Топперы</span></a>
   </div>
 </div>
 
@@ -387,8 +429,7 @@
 <!-- CATALOG -->
 <section id="catalog">
   <div class="reveal">
-    <div class="section-tag">✦ Наши изделия</div>
-    <h2 class="section-title">КАТАЛОГ СВЕТИЛЬНИКОВ</h2>
+    <h2 class="section-title">Лампы</h2>
   </div>
   <div class="catalog-grid" id="productGrid"></div>
 </section>
@@ -402,11 +443,10 @@
   <div style="position:absolute;bottom:-60px;left:-60px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(156,90,29,0.07) 0%,transparent 70%);pointer-events:none;"></div>
 
   <div class="reveal" style="text-align:center;position:relative;z-index:1;margin-bottom:2.5rem;">
-    <div class="section-tag">✦ Три режима освещения</div>
-    <h2 class="section-title" style="text-align:center;">ПОЧУВСТВУЙ<br><span style="color:var(--accent);">АТМОСФЕРУ ПРЯМО ЗДЕСЬ</span></h2>
+    <h2 class="section-title" style="text-align:center;">Почувствуйте<br><span style="color:var(--accent);">атмосферу прямо здесь</span></h2>
     <p style="color:var(--muted);max-width:500px;margin:0.8rem auto 0;line-height:1.7;">Переключи режим освещения и ощути как меняется атмосфера. Один светильник — три разных настроения.</p>
   </div>
-  <div style="text-align:center;margin-top:-1rem;margin-bottom:0.5rem;position:relative;z-index:1;"><a href="#catalog" style="display:inline-flex;align-items:center;gap:0.5rem;color:var(--accent);font-weight:700;font-size:0.88rem;text-decoration:none;opacity:0.8;border-bottom:1px solid rgba(156,90,29,0.25);padding-bottom:2px;">Смотреть все светильники в каталоге →</a></div>
+  <div style="text-align:center;margin-top:-1rem;margin-bottom:0.5rem;position:relative;z-index:1;"><a href="#catalog" style="display:inline-flex;align-items:center;gap:0.5rem;color:var(--accent);font-weight:700;font-size:0.88rem;text-decoration:none;opacity:0.8;border-bottom:1px solid rgba(156,90,29,0.25);padding-bottom:2px;">Смотреть все лампы →</a></div>
 
   <!-- LAMP SELECTOR -->
   <div style="position:relative;z-index:1;">
@@ -484,7 +524,7 @@
 
       <!-- lamp name only, no price or order btn -->
       <div style="text-align:center;margin-top:0.8rem;">
-        <div id="lpLampName" style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--text);letter-spacing:0.04em;opacity:0.7;"></div>
+        <div id="lpLampName" style="font-family:'Rubik',sans-serif;font-size:1.8rem;color:var(--text);letter-spacing:0.04em;opacity:0.7;"></div>
         <div id="lpLampPrice" style="display:none;"></div>
       </div>
     </div>
@@ -493,7 +533,7 @@
     <div style="display:flex;flex-direction:column;gap:1rem;" class="mode-col">
       <div id="lpMoodCard" style="padding:1.5rem;background:var(--card);border:1.5px solid rgba(156,90,29,0.15);border-radius:10px;transition:all 0.6s;">
         <div id="lpMoodIcon" style="font-size:2rem;margin-bottom:0.6rem;">🌅</div>
-        <div id="lpMoodTitle" style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--accent);transition:color 0.8s;">Уютный вечер</div>
+        <div id="lpMoodTitle" style="font-family:'Rubik',sans-serif;font-size:1.5rem;color:var(--accent);transition:color 0.8s;">Уютный вечер</div>
         <div id="lpMoodDesc" style="color:var(--muted);font-size:0.85rem;line-height:1.6;margin-top:0.4rem;">Тёплый янтарный свет как у свечи. Снимает напряжение после рабочего дня, идеален для отдыха и романтики.</div>
       </div>
 
@@ -882,13 +922,66 @@ function lpOrder() {
 // Init — called after PRODUCTS are defined (see bottom script)
 </script>
 
+<!-- LITHOPHANES -->
+<section id="litofany" class="goods">
+  <div class="goods-grid">
+    <div class="goods-photos reveal">
+      <img src="img/lit1.webp" alt="Литофан с выключенным светом" loading="lazy">
+      <img src="img/lit2.webp" alt="Тот же литофан с включённым светом" loading="lazy">
+      <img src="img/lit3.webp" alt="Литофан в светлой рамке на столе" loading="lazy">
+      <img src="img/lit4.webp" alt="Литофан в тёмной рамке у окна" loading="lazy">
+    </div>
+    <div class="reveal">
+      <h2 class="section-title">Литофан из вашего фото</h2>
+      <p>Свет выключен, и это просто белая пластина. Включаете, и на ней появляется ваша фотография.</p>
+      <p>Краски здесь нет: где пластик толще, там темнее. Принтер печатает такую картинку больше шести часов.</p>
+      <ul>
+        <li>Подойдёт свадебное, семейное или любое другое фото</li>
+        <li>Рамка с подсветкой, светлая или тёмная</li>
+        <li>Доставка по Казахстану бесплатно</li>
+      </ul>
+      <p>Пришлите фото в WhatsApp, мы посмотрим, подходит ли оно, и назовём цену.</p>
+      <button class="btn-dark" onclick="quickOrder('Литофан из фото')">Заказать литофан</button>
+    </div>
+  </div>
+</section>
+
+<!-- TOPPERS -->
+<section id="toppery" class="goods alt">
+  <div class="goods-grid">
+    <div class="reveal">
+      <h2 class="section-title">Топперы для кофеен</h2>
+      <p>Маленькие фигурки на крышку стакана. Есть готовые: овечка 2027, Дед Мороз, капибара, котик, пингвин и другие. Можем сделать и свою, с вашим логотипом или персонажем.</p>
+      <table class="ptable">
+        <tr><th>Количество</th><th>Цена за штуку, один цвет</th></tr>
+        <tr><td>50 шт</td><td>250 ₸</td></tr>
+        <tr><td>100 шт</td><td>200 ₸</td></tr>
+        <tr><td>200 шт</td><td>180 ₸</td></tr>
+        <tr><td>300 шт</td><td>170 ₸</td></tr>
+        <tr><td>500 шт</td><td>160 ₸</td></tr>
+        <tr><td>от 1000 шт</td><td>150 ₸</td></tr>
+      </table>
+      <p class="note">Два или три цвета: +50 ₸ за штуку, от 1000 шт +30 ₸. Своя фигурка: 10 000 ₸ один раз, от 300 шт бесплатно. Предоплата 50%.</p>
+      <button class="btn-dark" onclick="quickOrder('Топперы для кофейни')">Заказать топперы</button>
+    </div>
+    <div class="reveal">
+      <div class="goods-photos">
+        <img src="img/top1.webp" alt="Топперы на стаканах с кофе" loading="lazy">
+        <img src="img/top2.webp" alt="Все готовые фигурки" loading="lazy">
+        <img src="img/top4.webp" alt="Капибара на белой крышке" loading="lazy">
+        <img src="img/top3.webp" alt="Два вида крепления: наклейка и ножка в отверстие крышки" loading="lazy">
+      </div>
+      <p class="note" style="margin-top:.8rem">На картинках 3D-модели фигурок.</p>
+    </div>
+  </div>
+</section>
+
 <!-- QUICK ORDER FORM (below catalog) -->
 <section id="quick-order" style="padding:3rem 4rem 5rem;background:linear-gradient(170deg,var(--bg) 0%,var(--surface) 100%);position:relative;overflow:hidden;">
   <div style="position:absolute;top:-80px;right:-80px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,100,0.09) 0%,transparent 70%);pointer-events:none;"></div>
   <div class="reveal" style="margin-bottom:2rem;">
-    <div class="section-tag">✦ Быстрый заказ</div>
-    <h2 class="section-title">ОСТАВЬТЕ ЗАЯВКУ</h2>
-    <p style="color:var(--muted);font-size:0.95rem;line-height:1.7;max-width:500px;margin-top:0.5rem;">Заказы принимаются через WhatsApp — быстро и удобно.</p>
+        <h2 class="section-title">Оставьте заявку</h2>
+    <p style="color:var(--muted);font-size:0.95rem;line-height:1.7;max-width:500px;margin-top:0.5rem;">Заказы принимаем в WhatsApp.</p>
   </div>
   <div class="contact-grid">
     <div class="contact-info reveal">
@@ -908,7 +1001,7 @@ function lpOrder() {
         </div>
       </div>
       <form class="contact-form" onsubmit="submitForm(event)">
-        <div class="form-group"><label>Какой светильник интересует?</label><select id="productSelect2"><option value="">Выбрать...</option></select></div>
+        <div class="form-group"><label>Что хотите заказать?</label><select id="productSelect2"><option value="">Выбрать...</option></select></div>
         <div class="form-group"><label>Сообщение <span style="font-size:0.7rem;color:var(--muted);font-weight:400;letter-spacing:0;">(необязательно)</span></label><textarea id="inputMessage2" placeholder="Задайте вопрос или уточните детали..."></textarea></div>
         <button id="wa-order-btn" type="submit" class="btn-submit" style="display:flex;align-items:center;justify-content:center;gap:0.6rem;">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -928,36 +1021,33 @@ function lpOrder() {
 <!-- ABOUT HERO -->
 <div style="padding:5.5rem 4rem 2rem;background:linear-gradient(160deg,var(--surface) 0%,var(--bg) 100%);border-bottom:1px solid rgba(156,90,29,0.1);">
   <button onclick="showPage('home')" style="display:inline-flex;align-items:center;gap:0.5rem;background:none;border:1px solid rgba(156,90,29,0.25);color:var(--muted);padding:0.5rem 1.1rem;border-radius:2px;font-family:'Mulish',sans-serif;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;margin-bottom:1.5rem;transition:all 0.2s;" onmouseover="this.style.color='var(--accent)';this.style.borderColor='var(--accent)'" onmouseout="this.style.color='var(--muted)';this.style.borderColor='rgba(156,90,29,0.25)'">← Каталог</button>
-  <div class="section-tag">✦ О компании</div>
-  <h1 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1;margin-bottom:1rem;">О НАС</h1>
-  <p style="color:var(--muted);max-width:580px;line-height:1.8;font-size:0.95rem;">Мы — небольшая мастерская из Кызылорды, которая создаёт уникальные 3D-печатные светильники. Каждое изделие — авторская работа, сделанная с любовью к деталям и свету.</p>
+  <h1 style="font-family:'Rubik',sans-serif;font-size:clamp(2.5rem,6vw,4.5rem);line-height:1;margin-bottom:1rem;">О нас</h1>
+  <p style="color:var(--muted);max-width:580px;line-height:1.8;font-size:0.95rem;">Мы небольшая мастерская 3D-печати из Кызылорды. Делаем лампы, литофаны из ваших фотографий и топперы для кофеен.</p>
 </div>
 
 <!-- WHY -->
 <section id="why">
   <div class="reveal">
-    <div class="section-tag">✦ Наши преимущества</div>
-    <h2 class="section-title">ПОЧЕМУ ВЫБИРАЮТ НАС</h2>
+    <h2 class="section-title">Почему выбирают нас</h2>
   </div>
   <div class="features-grid">
-    <div class="feature-card reveal"><div class="feature-icon">🎨</div><div class="feature-title">Уникальный дизайн</div><div class="feature-desc">Каждый светильник — авторское изделие. Создаём под ваш интерьер и вкус.</div></div>
+    <div class="feature-card reveal"><div class="feature-icon">🎨</div><div class="feature-title">Под ваш заказ</div><div class="feature-desc">Лампы подбираем под ваш интерьер, литофаны печатаем с вашего фото, топперы делаем с вашим логотипом.</div></div>
     <div class="feature-card reveal"><div class="feature-icon">🚚</div><div class="feature-title">Бесплатная доставка</div><div class="feature-desc">Доставляем по всему Казахстану бесплатно через Казпочту. Без скрытых платежей.</div></div>
-    <div class="feature-card reveal"><div class="feature-icon">⚡</div><div class="feature-title">Быстрое изготовление</div><div class="feature-desc">Готовим ваш заказ за 3–7 дней и сразу отправляем почтой.</div></div>
+    <div class="feature-card reveal"><div class="feature-icon">⚡</div><div class="feature-title">Быстрое изготовление</div><div class="feature-desc">Лампы готовим за 3–7 дней и сразу отправляем почтой.</div></div>
     <div class="feature-card reveal"><div class="feature-icon">🌿</div><div class="feature-title">Безопасные материалы</div><div class="feature-desc">Используем только безопасный PLA пластик. Без запаха и вредных веществ.</div></div>
-    <div class="feature-card reveal"><div class="feature-icon">🌡️</div><div class="feature-title">Три режима освещения</div><div class="feature-desc">Тёплый (2700K), нейтральный (4000K) и холодный (6500K) свет — переключаются одной кнопкой на основании лампы.</div></div>
+    <div class="feature-card reveal"><div class="feature-icon">🌡️</div><div class="feature-title">Три режима света у ламп</div><div class="feature-desc">Тёплый (2700K), нейтральный (4000K) и холодный (6500K) свет — переключаются одной кнопкой на основании лампы.</div></div>
   </div>
 </section>
 
 <!-- PROCESS -->
 <section id="process">
   <div class="reveal">
-    <div class="section-tag">✦ Как мы работаем</div>
-    <h2 class="section-title">4 ШАГА ДО ВАШЕГО СВЕТА</h2>
+    <h2 class="section-title">Как проходит заказ</h2>
   </div>
   <div class="process-steps">
-    <div class="step reveal"><div class="step-num">1</div><div class="step-title">Выбираете</div><div class="step-desc">Выбираете понравившийся светильник из каталога.</div></div>
+    <div class="step reveal"><div class="step-num">1</div><div class="step-title">Выбираете</div><div class="step-desc">Выбираете лампу, присылаете фото для литофана или придумываете топпер.</div></div>
     <div class="step reveal"><div class="step-num">2</div><div class="step-title">Оставляете заявку</div><div class="step-desc">Пишете нам в WhatsApp или заполняете форму на сайте.</div></div>
-    <div class="step reveal"><div class="step-num">3</div><div class="step-title">Изготовление</div><div class="step-desc">Печатаем, собираем и проверяем качество. 3–7 дней.</div></div>
+    <div class="step reveal"><div class="step-num">3</div><div class="step-title">Изготовление</div><div class="step-desc">Печатаем, собираем и проверяем. Лампы готовы за 3–7 дней.</div></div>
     <div class="step reveal"><div class="step-num">4</div><div class="step-title">Доставка</div><div class="step-desc">Отправляем Казпочтой бесплатно по всему Казахстану.</div></div>
   </div>
 </section>
@@ -966,8 +1056,7 @@ function lpOrder() {
 <!-- CONTACT -->
 <section id="contact">
   <div class="reveal">
-    <div class="section-tag">✦ Связаться</div>
-    <h2 class="section-title">КОНТАКТЫ</h2>
+    <h2 class="section-title">Контакты</h2>
   </div>
   <div class="contact-grid">
     <div class="contact-info reveal">
@@ -981,8 +1070,8 @@ function lpOrder() {
     <div class="reveal" style="display:flex;flex-direction:column;gap:1.5rem;">
       <div style="background:var(--card);border:1px solid rgba(156,90,29,0.15);border-radius:6px;padding:2rem;">
         <div style="font-size:2rem;margin-bottom:1rem;">🛒</div>
-        <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.6rem;margin-bottom:0.5rem;">Хотите заказать?</h3>
-        <p style="color:var(--muted);font-size:0.88rem;line-height:1.7;margin-bottom:1.5rem;">Перейдите в каталог, выберите светильник и оставьте заявку прямо на странице каталога.</p>
+        <h3 style="font-family:'Rubik',sans-serif;font-size:1.6rem;margin-bottom:0.5rem;">Хотите заказать?</h3>
+        <p style="color:var(--muted);font-size:0.88rem;line-height:1.7;margin-bottom:1.5rem;">Выберите, что вам нужно, и оставьте заявку на главной странице.</p>
         <button onclick="showPage('home');scrollToCatalog();" class="btn-submit" style="width:100%;">Перейти в каталог →</button>
       </div>
       <a href="https://wa.me/77711347242" target="_blank" style="display:flex;align-items:center;gap:1rem;background:#25D366;color:#fff;text-decoration:none;padding:1.2rem 1.5rem;border-radius:6px;font-weight:700;font-size:0.9rem;transition:opacity 0.2s;" onmouseover="this.style.opacity='0.88'" onmouseout="this.style.opacity='1'">
@@ -995,8 +1084,8 @@ function lpOrder() {
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-logo">sadu<span> lab</span></div>
-  <div class="footer-copy">© 2025 sadu lab · Кызылорда, Казахстан</div>
+  <div class="footer-logo"><svg viewBox="100 318 822 316" height="38" role="img" aria-label="sadu lab"><g fill="none" stroke="#20130B" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"><circle cx="394" cy="520" r="74"/><circle cx="604" cy="520" r="74"/><path d="M250 462C228 440 150 432 142 478C136 520 254 512 250 562C246 608 160 606 134 578"/><path d="M468 446V594M678 352V594M756 446V528C756 616 888 616 888 528V446M888 528V594"/></g><circle cx="604" cy="520" r="60" fill="#FFF3DF"/><circle cx="604.0" cy="489.0" r="11" fill="#20130B"/><circle cx="633.5" cy="510.4" r="11" fill="#20130B"/><circle cx="622.2" cy="545.1" r="11" fill="#20130B"/><circle cx="585.8" cy="545.1" r="11" fill="#20130B"/><circle cx="574.5" cy="510.4" r="11" fill="#20130B"/><circle cx="604" cy="520" r="9" fill="#20130B"/></svg></div>
+  <div class="footer-copy">© 2026 sadu lab · Кызылорда, Казахстан</div>
   <div class="social-links">
     <a href="https://instagram.com/sadu_lab" target="_blank" class="social-link" title="Instagram">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1035,7 +1124,7 @@ function lpOrder() {
         <li>Кабель 1.5м с вилкой</li>
         <li>Бесплатная доставка по Казахстану (Казпочта)</li>
       </ul>
-      <button class="modal-order-btn" onclick="orderProduct()">Заказать этот светильник →</button>
+      <button class="modal-order-btn" onclick="orderProduct()">Заказать эту лампу</button>
     </div>
   </div>
 </div>
@@ -1223,7 +1312,11 @@ function renderProducts() {
     s.innerHTML = '<option value="">Выбрать...</option>';
     products.forEach(p => {
       const o = document.createElement('option');
-      o.value = p.name; o.textContent = p.name; s.appendChild(o);
+      o.value = p.name; o.textContent = 'Лампа ' + p.name; s.appendChild(o);
+    });
+    ['Литофан из фото', 'Топперы для кофейни', 'Своя идея'].forEach(n => {
+      const o = document.createElement('option');
+      o.value = n; o.textContent = n; s.appendChild(o);
     });
   });
   observeReveal();
