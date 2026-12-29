@@ -12,15 +12,15 @@ $$('[data-light]').forEach(box=>{
 });
 // фото лампы
 $$('.gal').forEach(g=>{const bs=$$('.thumbs button',g),m=$('.main img',g);bs.forEach(b=>b.onclick=()=>{press(bs,b);m.src=b.value;});});
-// калькулятор топперов. Цены меняйте здесь
-const TIERS=[[1000,150],[500,160],[300,170],[200,180],[100,200],[50,250]];
+// калькулятор топперов. Цены меняйте здесь: [от скольких штук, один цвет, 2–3 цвета]: [от скольких штук, один цвет, 2–3 цвета]
+const TIERS=[[1000,80,100],[500,95,120],[300,100,130],[200,110,140],[100,120,150],[50,130,160]];
 const calc=$('.calc');
 if(calc){
   const figs=$$('.figs button'),qs=$$('.qty button');let fig=figs[0],q=100;
   const show=()=>{
     const own=fig.value==='own',col=+(own?$('#cols').value:fig.dataset.c);
     $('#colbox').hidden=!own;
-    const per=TIERS.find(t=>q>=t[0])[1]+(col>1?(q>=1000?30:50):0),setup=own&&q<300?10000:0,sum=per*q+setup;
+    const per=TIERS.find(t=>q>=t[0])[col>1?2:1],setup=own&&q<300?10000:0,sum=per*q+setup;
     $('.total').textContent=fmt(sum);
     $('#per').textContent=`${q} шт по ${fmt(per)}`+(setup?` и ${fmt(setup)} за разработку фигурки`:own?', разработка фигурки бесплатно':'');
     $('#pre').textContent=`Предоплата 50%: ${fmt(sum/2)}`;
